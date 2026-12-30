@@ -33,4 +33,4 @@ python -m http.server          # then open localhost:8000/?evening
 python -m pytest               # writes test_sheet.csv again
 ```
 
-Built by Clovers Akitoye with AI-assisted development. The fonts are Besley and Atkinson Hyperlegible Next, both under the SIL Open Font License.
+Built by Clovers Akitoye. The fonts are Besley and Atkinson Hyperlegible Next, both under the SIL Open Font License.
