@@ -1,0 +1,61 @@
+test,requirement,what was checked,result
+T01,R1,The itching scale has 0 to 10 and nothing else,pass
+T02,R1,A saved draft with an impossible score is not accepted (11),pass
+T02,R1,A saved draft with an impossible score is not accepted (-1),pass
+T02,R1,A saved draft with an impossible score is not accepted (7.5),pass
+T02,R1,"A saved draft with an impossible score is not accepted (""7"")",pass
+T02,R1,A saved draft with an impossible score is not accepted (null),pass
+T03,"R1, R6",Zero itching is an answer and does not look like a blank,pass
+T04,R2,The sleep scale has 0 to 10 and nothing else,pass
+T05,R3,The time question only shows after Yes,pass
+T06,R4,"Saying No asks what stopped them, and hides the time",pass
+T07,"R3, R4",Changing Yes to No drops the time that was typed,pass
+T08,R5,The extra question shows at 2 points worse and not before (3-5-True),pass
+T08,R5,The extra question shows at 2 points worse and not before (3-4-False),pass
+T08,R5,The extra question shows at 2 points worse and not before (3-3-False),pass
+T08,R5,The extra question shows at 2 points worse and not before (6-2-False),pass
+T08,R5,The extra question shows at 2 points worse and not before (0-2-True),pass
+T09,R5,The first entry never gets the extra question,pass
+T10,R5,After a missed night it compares with the last entry there is,pass
+T11,R6,Leaving a question out stops it and points at that question (How bad was the itching),pass
+T11,R6,Leaving a question out stops it and points at that question (How well did you sleep),pass
+T11,R6,Leaving a question out stops it and points at that question (Did you put on),pass
+T11,R6,Leaving a question out stops it and points at that question (Do you have trouble breathing),pass
+T12,R6,Typing only spaces does not count,pass
+T13,R7,It opens at 6 in the evening (2027-02-10T17:59:59-False),pass
+T13,R7,It opens at 6 in the evening (2027-02-10T18:00:00-True),pass
+T13,R7,It opens at 6 in the evening (2027-02-10T23:59:59-True),pass
+T14,R7,A second entry for the same evening is not offered,pass
+T15,R8,Last night can be filled in until noon and not after (2027-02-11T00:00:00-True),pass
+T15,R8,Last night can be filled in until noon and not after (2027-02-11T11:59:59-True),pass
+T15,R8,Last night can be filled in until noon and not after (2027-02-11T12:00:00-False),pass
+T16,"R8, R11",A late entry says so and belongs to the night before,pass
+T17,R8,"Starting at 11.50 and sending at 12.05 is refused, and the patient is told",pass
+T18,"R8, R11","Starting before midnight and sending after counts as late, for the right day",pass
+T19,R9,Every answer is shown before it is sent,pass
+T20,R9,Going back keeps the answers and lets one be changed,pass
+T21,R10,Nothing on the page can open a sent entry again,pass
+T22,"R7, R10",Tapping send twice quickly sends one entry,pass
+T23,R7,The same evening open in two tabs still sends one entry,pass
+T24,R11,The sent time is saved to the second,pass
+T25,"R7, R11",The day is the patient's own day wherever they are (Africa/Lagos),pass
+T25,"R7, R11",The day is the patient's own day wherever they are (Pacific/Auckland),pass
+T25,"R7, R11",The day is the patient's own day wherever they are (America/Los_Angeles),pass
+T26,R8,The morning the clocks go forward still belongs to the night before,pass
+T27,R12,Itching of 8 or more says ring the trial team (7-False),pass
+T27,R12,Itching of 8 or more says ring the trial team (8-True),pass
+T27,R12,Itching of 8 or more says ring the trial team (10-True),pass
+T28,R12,"Trouble breathing says ring 999, before and after sending",pass
+T29,R13,Closing the page halfway keeps what was filled in,pass
+T30,R13,A half finished entry from Monday does not fill in Tuesday,pass
+T31,R14,The whole diary can be done without touching the screen,pass
+T32,R14,Every field has a name a screen reader can say,pass
+T33,R14,"Nothing runs off the side, and the text is at least 18 pixels (320)",pass
+T33,R14,"Nothing runs off the side, and the text is at least 18 pixels (390)",pass
+T33,R14,"Nothing runs off the side, and the text is at least 18 pixels (768)",pass
+T34,R14,Every answer is at least 44 pixels in both directions,pass
+T35,R15,"The spreadsheet holds every entry, even with commas, quotes and new lines in the text",pass
+T36,R15,Text that starts with = cannot run as a formula in a spreadsheet,pass
+T37,R9,Code typed into the box shows up as words and does not run,pass
+T38,R16,Filling in a whole diary sends nothing anywhere,pass
+T39,R7,"The practice link opens the diary in the afternoon, and an ordinary visit does not",pass
