@@ -1,4 +1,4 @@
-# Evening diary for a trial
+# Trial Patient Diary
 
 In a lot of trials the patient fills in a diary at home every evening, how bad was the itching, did you sleep, did you put the patch on. It sounds simple, and then somebody types 11 out of 10, or fills in Monday on Wednesday, or tells the form they cannot breathe and the form just says thank you. So I wrote down what the diary has to do, built it, and then tested it like a trial team would before a real patient ever touches it.
 
